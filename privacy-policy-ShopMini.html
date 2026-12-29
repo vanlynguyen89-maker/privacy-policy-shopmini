@@ -30,83 +30,104 @@
   <p>Sổ bán hàng trên điện thoại · Nhà phát triển: LN Global</p>
 </header>
 <main>
-  <p class="muted">Có hiệu lực từ ngày 27/12/2026. English version below.</p>
+  <p class="muted">Có hiệu lực từ ngày 29/12/2026. <a href="#english">English version below.</a></p>
 
   <section>
     <h2>1. Tóm tắt</h2>
     <ul>
-      <li>ShopMini không có tài khoản, không có máy chủ riêng và không có quảng cáo.</li>
-      <li>Mọi dữ liệu cửa hàng (sản phẩm, đơn hàng, khách hàng, nhà cung cấp, công nợ, thu chi, ảnh hóa đơn) chỉ lưu trong bộ nhớ riêng của ứng dụng trên điện thoại của bạn.</li>
+      <li>ShopMini không có tài khoản và không có máy chủ riêng. Mọi dữ liệu cửa hàng (sản phẩm, đơn hàng, khách hàng, nhà cung cấp, công nợ, thu chi, ảnh hóa đơn) chỉ lưu trong bộ nhớ riêng của ứng dụng trên điện thoại của bạn.</li>
       <li>LN Global không nhận, không xem và không bán dữ liệu cửa hàng của bạn.</li>
+      <li>Ứng dụng miễn phí và có quảng cáo của Google AdMob. Thư viện quảng cáo của Google tự thu thập một số dữ liệu kỹ thuật như nêu ở mục 5. Dữ liệu cửa hàng không bao giờ được gửi cho dịch vụ quảng cáo.</li>
     </ul>
   </section>
 
   <section>
     <h2>2. Dữ liệu bạn nhập và nơi lưu</h2>
     <p>Thông tin cửa hàng, sản phẩm, đơn bán, phiếu nhập, khách hàng, nhà cung cấp, công nợ và chi phí do bạn nhập được lưu trong một tệp trong bộ nhớ riêng của ShopMini trên máy. Ứng dụng không gửi tệp này đi đâu.</p>
-    <p>Khi bạn bấm <b>Sao lưu</b>, ShopMini tạo một tệp sao lưu và lưu vào nơi bạn tự chọn (bộ nhớ máy, Google Drive…). Việc giữ và chia sẻ tệp đó do bạn quyết định.</p>
+    <p>Ngôn ngữ, quốc gia và đơn vị tiền tệ bạn chọn chỉ dùng để hiển thị số, tiền, ngày giờ và đơn vị đo cho đúng nước của bạn; các lựa chọn này cũng chỉ lưu trên máy.</p>
+    <p>Khi bạn bấm <b>Sao lưu</b>, ShopMini tạo một tệp sao lưu và lưu vào nơi bạn tự chọn (bộ nhớ máy, Google Drive…). Việc giữ và chia sẻ tệp đó do bạn quyết định. Nếu tính năng Sao lưu của Android/Google trên máy đang bật, hệ thống cũng có thể tự sao lưu dữ liệu ứng dụng vào tài khoản Google của bạn theo chính sách của Google.</p>
   </section>
 
   <section>
     <h2>3. Máy ảnh và ảnh</h2>
     <ul>
       <li>Máy ảnh chỉ được dùng khi bạn bấm quét mã vạch hoặc chụp hóa đơn nhập hàng.</li>
-      <li>Việc đọc mã vạch và đọc chữ trên hóa đơn chạy ngay trên điện thoại bằng thư viện Google ML Kit đóng sẵn trong ứng dụng. Hình ảnh, mã vạch và chữ đọc được không được gửi lên máy chủ.</li>
-      <li>Ảnh hóa đơn bạn chụp hoặc chọn từ thư viện được giữ trong bộ nhớ riêng của ứng dụng cùng với phiếu nhập.</li>
+      <li>Việc đọc mã vạch và đọc chữ trên hóa đơn chạy ngay trên điện thoại bằng thư viện Google ML Kit. Hình ảnh, mã vạch và chữ đọc được không được gửi lên máy chủ.</li>
+      <li>Để đọc hóa đơn chữ Trung, Nhật hoặc Hàn, mô hình nhận dạng chữ tương ứng được dịch vụ Google Play tải về máy một lần khi cần; sau đó việc đọc vẫn diễn ra ngay trên máy.</li>
+      <li>Ảnh hóa đơn bạn chụp hoặc chọn được giữ trong bộ nhớ riêng của ứng dụng cùng với phiếu nhập (bạn có thể tắt việc giữ ảnh trong Cài đặt).</li>
       <li>ShopMini không xin quyền đọc toàn bộ thư viện ảnh; khi chọn ảnh, ứng dụng dùng khung chọn ảnh của Android và chỉ nhận ảnh bạn chọn.</li>
     </ul>
   </section>
 
   <section>
     <h2>4. Kết nối Internet</h2>
-    <p>ShopMini hoạt động không cần mạng. Ứng dụng chỉ dùng Internet để:</p>
+    <p>Các chức năng sổ bán hàng hoạt động không cần mạng. Ứng dụng dùng Internet cho:</p>
     <ul>
-      <li><b>Trang Store:</b> tải danh sách các ứng dụng khác của LN Global (một bảng tính công khai trên Google Sheets) và biểu tượng của chúng (từ máy chủ của Google). Yêu cầu này không chứa dữ liệu cửa hàng của bạn.</li>
-      <li><b>Số liệu chẩn đoán của Google ML Kit:</b> thư viện ML Kit có thể gửi cho Google thông tin kỹ thuật về hiệu năng và mức sử dụng tính năng quét (ví dụ: kiểu máy, phiên bản Android, phiên bản ứng dụng, thời gian xử lý, mã lỗi) để Google duy trì và cải thiện thư viện. Số liệu này không gồm hình ảnh, mã vạch hay dữ liệu cửa hàng của bạn. Xem <a href="https://developers.google.com/ml-kit/terms">Điều khoản ML Kit</a> và <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</li>
-      <li><b>Đánh giá trên Google Play:</b> thỉnh thoảng ứng dụng mời bạn chấm điểm bằng khung đánh giá của Google Play. Điểm và nhận xét (nếu bạn gửi) do Google Play xử lý theo chính sách của Google; LN Global chỉ thấy đánh giá công khai như trên trang CH Play.</li>
+      <li><b>Quảng cáo</b> (mục 5).</li>
+      <li><b>Trang Store:</b> tải danh sách các ứng dụng khác của LN Global (một bảng tính công khai trên Google Sheets) và biểu tượng của chúng. Yêu cầu này không chứa dữ liệu cửa hàng của bạn.</li>
+      <li><b>Số liệu chẩn đoán của Google ML Kit:</b> thư viện ML Kit có thể gửi cho Google thông tin kỹ thuật về hiệu năng và mức sử dụng tính năng quét (ví dụ: kiểu máy, phiên bản Android, phiên bản ứng dụng, thời gian xử lý, mã lỗi). Số liệu này không gồm hình ảnh, mã vạch hay dữ liệu cửa hàng. Xem <a href="https://developers.google.com/ml-kit/terms">Điều khoản ML Kit</a>.</li>
+      <li><b>Đánh giá trên Google Play:</b> thỉnh thoảng ứng dụng mời bạn chấm điểm bằng khung đánh giá của Google Play. Điểm và nhận xét do Google Play xử lý theo chính sách của Google.</li>
     </ul>
   </section>
 
+  <section id="quang-cao">
+    <h2>5. Quảng cáo (Google AdMob)</h2>
+    <p>ShopMini hiển thị quảng cáo của Google AdMob ở cuối trang Tổng quan và trang Báo cáo, và quảng cáo có thưởng khi bạn tự chọn "Xem 1 quảng cáo để tắt quảng cáo 1 giờ" trong Cài đặt. Quảng cáo không bao giờ hiện khi bạn đang bán hàng, quét mã hay nhập hàng.</p>
+    <p>Theo công bố của Google, thư viện Google Mobile Ads tự động thu thập và chia sẻ với Google các dữ liệu sau, cho mục đích quảng cáo, phân tích và chống gian lận:</p>
+    <ul>
+      <li>Địa chỉ IP của thiết bị (có thể dùng để ước lượng vị trí gần đúng);</li>
+      <li>Tương tác với sản phẩm (ví dụ: mở ứng dụng, chạm, xem video quảng cáo);</li>
+      <li>Thông tin chẩn đoán (ví dụ: nhật ký lỗi, thời gian mở ứng dụng, mức dùng pin);</li>
+      <li>Mã nhận dạng thiết bị: mã quảng cáo Android (advertising ID), app set ID.</li>
+    </ul>
+    <p>Dữ liệu này được mã hóa khi truyền (TLS). Bạn có thể đặt lại hoặc xóa mã quảng cáo trong Cài đặt Android → Quyền riêng tư → Quảng cáo. Xem cách Google dùng dữ liệu: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> và <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</p>
+    <p><b>Đồng ý quảng cáo:</b> ở những nơi pháp luật yêu cầu (ví dụ Khu vực kinh tế châu Âu, Vương quốc Anh, Thụy Sĩ), ShopMini dùng công cụ xin đồng ý của Google (User Messaging Platform) để hỏi bạn trước khi hiển thị quảng cáo cá nhân hóa. Bạn có thể đổi lựa chọn bất cứ lúc nào ở Cài đặt → Quảng cáo → "Tùy chọn quyền riêng tư quảng cáo".</p>
+    <p>Trên điện thoại không có dịch vụ Google Play, ShopMini không hiển thị quảng cáo.</p>
+  </section>
+
   <section>
-    <h2>5. Chia sẻ</h2>
+    <h2>6. Chia sẻ</h2>
     <p>Khi bạn bấm <b>Chia sẻ</b> (liên kết tải ứng dụng, ảnh mã QR, ảnh hóa đơn, ảnh kết quả kinh doanh), ShopMini mở bảng chia sẻ của Android và chỉ gửi nội dung tới ứng dụng bạn chọn. Ảnh chia sẻ được tạo tạm trong bộ nhớ đệm của ứng dụng, không lưu vào thư viện ảnh.</p>
   </section>
 
   <section>
-    <h2>6. Quyền ứng dụng sử dụng</h2>
+    <h2>7. Quyền ứng dụng sử dụng</h2>
     <ul>
       <li><b>Máy ảnh (CAMERA):</b> quét mã vạch và chụp hóa đơn; chỉ khi bạn bấm nút.</li>
-      <li><b>Internet (INTERNET, ACCESS_NETWORK_STATE):</b> trang Store và các mục nêu ở phần 4.</li>
+      <li><b>Internet (INTERNET, ACCESS_NETWORK_STATE):</b> các mục nêu ở phần 4 và 5.</li>
+      <li><b>Mã quảng cáo (AD_ID):</b> do thư viện Google Mobile Ads dùng cho quảng cáo (mục 5).</li>
     </ul>
-    <p>ShopMini không dùng vị trí, danh bạ, micro, mã quảng cáo hay theo dõi hành vi để quảng cáo.</p>
+    <p>ShopMini không dùng vị trí GPS, danh bạ hay micro.</p>
   </section>
 
   <section id="xoa-du-lieu">
-    <h2>7. Xóa dữ liệu</h2>
-    <p>Vì không có tài khoản và máy chủ, mọi dữ liệu cửa hàng nằm trên máy của bạn. Bạn có thể xóa toàn bộ bằng cách gỡ ứng dụng hoặc vào Cài đặt Android → Ứng dụng → ShopMini → Bộ nhớ → Xóa dữ liệu. Các tệp sao lưu bạn đã lưu ra ngoài cần được xóa riêng ở nơi bạn lưu.</p>
+    <h2>8. Xóa dữ liệu</h2>
+    <p>Vì không có tài khoản và máy chủ, mọi dữ liệu cửa hàng nằm trên máy của bạn. Bạn có thể xóa toàn bộ bằng cách gỡ ứng dụng hoặc vào Cài đặt Android → Ứng dụng → ShopMini → Bộ nhớ → Xóa dữ liệu. Các tệp sao lưu bạn đã lưu ra ngoài cần được xóa riêng ở nơi bạn lưu. Dữ liệu do Google thu thập cho quảng cáo được quản lý theo chính sách của Google; bạn có thể xóa mã quảng cáo trong Cài đặt Android.</p>
   </section>
 
   <section>
-    <h2>8. Trẻ em</h2>
+    <h2>9. Trẻ em</h2>
     <p>ShopMini là công cụ ghi sổ bán hàng dành cho người lớn, không hướng tới trẻ em dưới 13 tuổi.</p>
   </section>
 
   <section>
-    <h2>9. Thay đổi và liên hệ</h2>
+    <h2>10. Thay đổi và liên hệ</h2>
     <p>Khi chính sách thay đổi, ngày hiệu lực ở đầu trang sẽ được cập nhật. Mọi câu hỏi xin gửi về <a href="mailto:lnglobal.official0@gmail.com">lnglobal.official0@gmail.com</a>.</p>
   </section>
 
-  <h2 style="margin-top:36px">English</h2>
+  <h2 id="english" style="margin-top:36px">English</h2>
   <section>
-    <h2>Privacy Policy – ShopMini (effective 27 December 2026)</h2>
+    <h2>Privacy Policy – ShopMini (effective 29 December 2026)</h2>
     <ul>
-      <li><b>No account, no server, no ads.</b> All shop data you enter (products, orders, customers, suppliers, debts, expenses, invoice photos) is stored only in the app's private storage on your phone. LN Global does not receive, view or sell it.</li>
-      <li><b>Backups</b> are files you create and save where you choose.</li>
-      <li><b>Camera</b> is used only when you scan a barcode or photograph a purchase invoice. Barcode and text recognition run on the device with Google ML Kit bundled in the app; images, barcodes and recognised text are not uploaded.</li>
-      <li><b>Internet</b> is used only to download the list of other LN Global apps and their icons (Store page, a public Google Sheet), and by Google ML Kit, which may send Google technical performance and usage metrics (e.g. device model, Android version, app version, latency, error codes; never images or shop data). See the <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The Google Play in-app review card is handled by Google Play.</li>
+      <li><b>No account, no server of our own.</b> All shop data you enter (products, orders, customers, suppliers, debts, expenses, invoice photos) is stored only in the app's private storage on your phone. LN Global does not receive, view or sell it. Your language, country and currency choices are used only to show numbers, money, dates and units the way your country writes them, and stay on the phone.</li>
+      <li><b>Backups</b> are files you create and save where you choose. If Android/Google backup is turned on, the system may also back up app data to your Google account under Google's policies.</li>
+      <li><b>Camera</b> is used only when you scan a barcode or photograph a purchase invoice. Barcode and text recognition run on the device with Google ML Kit; images, barcodes and recognised text are not uploaded. For Chinese, Japanese or Korean invoices, the matching text model is downloaded once by Google Play services; reading still happens on the device.</li>
+      <li><b>Ads (Google AdMob):</b> the app is free and shows AdMob banners at the end of the Overview and Reports pages, and a rewarded ad only when you choose "Watch 1 ad to turn ads off for 1 hour". Ads never appear while you sell, scan or enter a purchase. According to Google, the Google Mobile Ads SDK automatically collects and shares with Google, for advertising, analytics and fraud prevention: the device IP address (which may be used to estimate general location), product interactions (app launches, taps, ad video views), diagnostic information (crash logs, app launch time, energy use) and device identifiers (Android advertising ID, app set ID). This data is encrypted in transit (TLS). Your shop data is never sent to ad services. You can reset or delete the advertising ID in Android settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</li>
+      <li><b>Consent:</b> where the law requires it (e.g. EEA, UK, Switzerland), ShopMini uses Google's User Messaging Platform to ask for your consent; you can change it any time in Settings → Ads → "Ad privacy options". On phones without Google Play services no ads are shown.</li>
+      <li><b>Other internet use:</b> downloading the list of other LN Global apps and their icons (Store page, a public Google Sheet); Google ML Kit technical performance metrics (never images or shop data; see the <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a>); the Google Play in-app review card, handled by Google Play.</li>
       <li><b>Sharing</b> happens only when you tap Share, through Android's share sheet, to the app you pick. Shared pictures are temporary files in the app's cache.</li>
-      <li><b>Permissions:</b> CAMERA, INTERNET, ACCESS_NETWORK_STATE. No location, contacts, microphone or advertising ID.</li>
-      <li><b>Deleting data:</b> uninstall the app or clear its storage in Android settings. Backup files you saved elsewhere must be deleted there.</li>
+      <li><b>Permissions:</b> CAMERA, INTERNET, ACCESS_NETWORK_STATE, AD_ID (used by the Google Mobile Ads SDK). No GPS location, contacts or microphone.</li>
+      <li><b>Deleting data:</b> uninstall the app or clear its storage in Android settings. Backup files you saved elsewhere must be deleted there. Ad data collected by Google is governed by Google's policies; you can delete the advertising ID in Android settings.</li>
       <li><b>Children:</b> ShopMini is a bookkeeping tool for adults and is not directed to children under 13.</li>
       <li><b>Contact:</b> <a href="mailto:lnglobal.official0@gmail.com">lnglobal.official0@gmail.com</a></li>
     </ul>
