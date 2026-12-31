@@ -30,7 +30,7 @@
   <p>Sổ bán hàng trên điện thoại · Nhà phát triển: LN Global</p>
 </header>
 <main>
-  <p class="muted">Có hiệu lực từ ngày 30/12/2026. <a href="#english">English version below.</a></p>
+  <p class="muted">Có hiệu lực từ ngày 31/12/2026. <a href="#english">English version below.</a></p>
 
   <section>
     <h2>1. Tóm tắt</h2>
@@ -38,7 +38,8 @@
       <li>ShopMini không có tài khoản và không có máy chủ riêng. Mọi dữ liệu cửa hàng (sản phẩm, đơn hàng, khách hàng, nhà cung cấp, công nợ, thu chi, ảnh hóa đơn) chỉ lưu trong bộ nhớ riêng của ứng dụng trên điện thoại của bạn.</li>
       <li>LN Global không nhận, không xem và không bán dữ liệu cửa hàng của bạn.</li>
       <li>Ứng dụng miễn phí và có quảng cáo của Google AdMob. Thư viện quảng cáo của Google tự thu thập một số dữ liệu kỹ thuật như nêu ở mục 5. Dữ liệu cửa hàng không bao giờ được gửi cho dịch vụ quảng cáo.</li>
-      <li>Lời nhắc cuối ngày là thông báo do chính điện thoại tạo ra, không qua máy chủ nào. Bạn có thể tắt bất cứ lúc nào (mục 7).</li>
+      <li>Lời nhắc cuối ngày là thông báo do chính điện thoại tạo ra, không qua máy chủ nào. Bạn có thể tắt bất cứ lúc nào (mục 8).</li>
+      <li>Dữ liệu chuyển sang từ ứng dụng LN Keyboard (nếu bạn dùng) chỉ đi từ ứng dụng này sang ứng dụng kia ngay trên điện thoại, không qua Internet (mục 7).</li>
     </ul>
   </section>
 
@@ -91,8 +92,18 @@
     <p>Khi bạn bấm <b>Chia sẻ</b> (liên kết tải ứng dụng, ảnh mã QR, ảnh hóa đơn, ảnh kết quả kinh doanh), ShopMini mở bảng chia sẻ của Android và chỉ gửi nội dung tới ứng dụng bạn chọn. Ảnh chia sẻ được tạo tạm trong bộ nhớ đệm của ứng dụng, không lưu vào thư viện ảnh.</p>
   </section>
 
+  <section id="ln-keyboard">
+    <h2>7. Nhận dữ liệu từ LN Keyboard</h2>
+    <ul>
+      <li>LN Keyboard là bàn phím của LN Global, có sổ ghi đơn và sổ nợ. Khi bạn tự bấm gửi dữ liệu từ LN Keyboard sang ShopMini, Android chuyển một tệp dữ liệu trực tiếp giữa hai ứng dụng trên cùng điện thoại. Không có gì đi qua Internet hay máy chủ của LN Global.</li>
+      <li>Tệp có thể gồm: tên và giá sản phẩm; tên, số điện thoại và địa chỉ khách hàng; đơn hàng (mặt hàng, số lượng, giá, ngày giao, ghi chú); các khoản nợ và số tiền đã trả.</li>
+      <li>ShopMini chỉ đọc tệp mà LN Keyboard chia sẻ cho nó, hiện bản xem trước để bạn kiểm tra, và chỉ lưu vào sổ khi bạn bấm <b>Lưu vào ShopMini</b>. Nếu bạn bấm Hủy, không có gì được lưu.</li>
+      <li>Dữ liệu đã lưu được giữ như mọi dữ liệu khác của cửa hàng (mục 2): trong bộ nhớ riêng của ShopMini, không gửi đi đâu.</li>
+    </ul>
+  </section>
+
   <section id="thong-bao">
-    <h2>7. Thông báo nhắc cuối ngày</h2>
+    <h2>8. Thông báo nhắc cuối ngày</h2>
     <ul>
       <li>ShopMini có thể gửi một lời nhắc ngắn vào cuối ngày để bạn ghi lại việc bán hàng. Lời nhắc được bật sẵn lúc 21:00, mọi ngày trong tuần. Bạn đổi giờ, chọn ngày hoặc tắt hẳn ở Cài đặt → Lời nhắc cuối ngày.</li>
       <li>Trên Android 13 trở lên, ứng dụng xin quyền gửi thông báo một lần sau khi bạn thiết lập xong cửa hàng. Nếu bạn từ chối, ứng dụng không gửi thông báo và không hỏi lại liên tục; bạn có thể bật lại trong cài đặt điện thoại.</li>
@@ -104,35 +115,35 @@
   </section>
 
   <section>
-    <h2>8. Quyền ứng dụng sử dụng</h2>
+    <h2>9. Quyền ứng dụng sử dụng</h2>
     <ul>
       <li><b>Máy ảnh (CAMERA):</b> quét mã vạch và chụp hóa đơn; chỉ khi bạn bấm nút.</li>
       <li><b>Internet (INTERNET, ACCESS_NETWORK_STATE):</b> các mục nêu ở phần 4 và 5.</li>
       <li><b>Mã quảng cáo (AD_ID):</b> do thư viện Google Mobile Ads dùng cho quảng cáo (mục 5).</li>
-      <li><b>Thông báo (POST_NOTIFICATIONS):</b> gửi lời nhắc cuối ngày (mục 7).</li>
-      <li><b>Chạy khi khởi động máy (RECEIVE_BOOT_COMPLETED):</b> đặt lại lịch lời nhắc sau khi bật lại máy (mục 7).</li>
+      <li><b>Thông báo (POST_NOTIFICATIONS):</b> gửi lời nhắc cuối ngày (mục 8).</li>
+      <li><b>Chạy khi khởi động máy (RECEIVE_BOOT_COMPLETED):</b> đặt lại lịch lời nhắc sau khi bật lại máy (mục 8).</li>
     </ul>
     <p>ShopMini không dùng vị trí GPS, danh bạ hay micro.</p>
   </section>
 
   <section id="xoa-du-lieu">
-    <h2>9. Xóa dữ liệu</h2>
+    <h2>10. Xóa dữ liệu</h2>
     <p>Vì không có tài khoản và máy chủ, mọi dữ liệu cửa hàng nằm trên máy của bạn. Bạn có thể xóa toàn bộ bằng cách gỡ ứng dụng hoặc vào Cài đặt Android → Ứng dụng → ShopMini → Bộ nhớ → Xóa dữ liệu. Các tệp sao lưu bạn đã lưu ra ngoài cần được xóa riêng ở nơi bạn lưu. Dữ liệu do Google thu thập cho quảng cáo được quản lý theo chính sách của Google; bạn có thể xóa mã quảng cáo trong Cài đặt Android.</p>
   </section>
 
   <section>
-    <h2>10. Trẻ em</h2>
+    <h2>11. Trẻ em</h2>
     <p>ShopMini là công cụ ghi sổ bán hàng dành cho người lớn, không hướng tới trẻ em dưới 13 tuổi.</p>
   </section>
 
   <section>
-    <h2>11. Thay đổi và liên hệ</h2>
+    <h2>12. Thay đổi và liên hệ</h2>
     <p>Khi chính sách thay đổi, ngày hiệu lực ở đầu trang sẽ được cập nhật. Mọi câu hỏi xin gửi về <a href="mailto:lnglobal.official0@gmail.com">lnglobal.official0@gmail.com</a>.</p>
   </section>
 
   <h2 id="english" style="margin-top:36px">English</h2>
   <section>
-    <h2>Privacy Policy – ShopMini (effective 30 December 2026)</h2>
+    <h2>Privacy Policy – ShopMini (effective 31 December 2026)</h2>
     <ul>
       <li><b>No account, no server of our own.</b> All shop data you enter (products, orders, customers, suppliers, debts, expenses, invoice photos) is stored only in the app's private storage on your phone. LN Global does not receive, view or sell it. Your language, country and currency choices are used only to show numbers, money, dates and units the way your country writes them, and stay on the phone.</li>
       <li><b>Backups</b> are files you create and save where you choose. If Android/Google backup is turned on, the system may also back up app data to your Google account under Google's policies.</li>
@@ -140,6 +151,7 @@
       <li><b>Ads (Google AdMob):</b> the app is free and shows AdMob banners at the end of the Overview and Reports pages, and a rewarded ad only when you choose "Watch 1 ad to turn ads off for 1 hour". Ads never appear while you sell, scan or enter a purchase. According to Google, the Google Mobile Ads SDK automatically collects and shares with Google, for advertising, analytics and fraud prevention: the device IP address (which may be used to estimate general location), product interactions (app launches, taps, ad video views), diagnostic information (crash logs, app launch time, energy use) and device identifiers (Android advertising ID, app set ID). This data is encrypted in transit (TLS). Your shop data is never sent to ad services. You can reset or delete the advertising ID in Android settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</li>
       <li><b>Consent:</b> where the law requires it (e.g. EEA, UK, Switzerland), ShopMini uses Google's User Messaging Platform to ask for your consent; you can change it any time in Settings → Ads → "Ad privacy options". On phones without Google Play services no ads are shown.</li>
       <li><b>Other internet use:</b> downloading the list of other LN Global apps and their icons (Store page, a public Google Sheet); Google ML Kit technical performance metrics (never images or shop data; see the <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a>); the Google Play in-app review card, handled by Google Play.</li>
+      <li><b>Data from LN Keyboard:</b> LN Keyboard is LN Global's keyboard with an order book and a debt book. When you choose to send its data to ShopMini, Android hands a file directly from one app to the other on the same phone; nothing goes over the internet or to an LN Global server. The file may contain product names and prices; customer names, phone numbers and addresses; orders (items, quantities, prices, delivery dates, notes); debts and amounts paid back. ShopMini reads only the file LN Keyboard shares with it, shows a preview for you to check, and saves it only when you tap <b>Save to ShopMini</b>; Cancel saves nothing. Saved data stays in ShopMini's private storage like the rest of your shop data.</li>
       <li><b>Sharing</b> happens only when you tap Share, through Android's share sheet, to the app you pick. Shared pictures are temporary files in the app's cache.</li>
       <li><b>End-of-day reminder:</b> ShopMini can show one short reminder at the end of the day to note your sales. It is on by default at 21:00 every day; you can change the time and days or turn it off in Settings → End-of-day reminder. On Android 13 and later the app asks once for notification permission after you set up your shop; if you refuse, no reminders are shown. Reminders are scheduled and created on the phone itself, with no server or push service, and no data leaves the phone for them. The text is a general sentence with no amounts, customer names or shop figures; the lock screen shows only "ShopMini". At most one per day, none on days you open the app, and they become rarer and then stop if you do not open the app for a while, until you open it again. To keep the schedule after a restart, a time change or an app update, the app receives Android's "boot completed" signal; it runs no background service and uses no exact alarms.</li>
       <li><b>Permissions:</b> CAMERA, INTERNET, ACCESS_NETWORK_STATE, AD_ID (used by the Google Mobile Ads SDK), POST_NOTIFICATIONS and RECEIVE_BOOT_COMPLETED (end-of-day reminder). No GPS location, contacts or microphone.</li>
